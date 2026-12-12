@@ -1,7 +1,19 @@
 #include <stdio.h>
 
 int main() {
-    printf("Hello, Victoria University!\n");
-    printf("My name is Kasemiire Tracey.\n");
+    int age;
+    
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    
+    if (age >= 18) {
+        printf("You are an adult.\n");
+    } else {
+        printf("You are a minor.\n");
+    }
+    
+    getchar(); /* This waits for you to press Enter before closing */
+    getchar(); /* This one catches the extra Enter key */
+    
     return 0;
 }
